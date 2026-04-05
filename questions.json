@@ -1,1454 +1,1202 @@
-  [
+[
   {
-    "id": "azi_q1",
-    "topic": "Economia Aziendale",
-    "question": "Il soggetto economico e':",
+    "id": "intermediari_q1",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa si intende per selezione avversa?",
     "choices": [
-      "Colui al quale fanno capo gli interessi interni d’azienda e in forza di cio' amministra e governa l’impresa.",
-      "Sempre presente nelle societa' di capitali ma mai nelle societa' di persone.",
-      "Colui il quale e' chiamato a rispondere con il proprio patrimonio personale delle obbligazioni della societa'.",
-      "Colui al quale fanno capo gli obblighi e i diritti che sorgono nello svolgimento dell’attivita' d’impresa."
-    ],
-    "answerIndex": 0
-  },
-  {
-    "id": "azi_q2",
-    "topic": "Economia Aziendale",
-    "question": "Nelle imprese pubbliche:",
-    "choices": [
-      "Nessuna delle alternative proposte e' corretta.",
-      "Il soggetto economico e' sempre di tipo privatistico.",
-      "Non vi e' né il soggetto economico né il soggetto giuridico.",
-      "La forma giuridica dell’impresa puo' essere anche quella della societa' commerciale -spa oppure Srl-"
+      "Nessuna delle altre risposte è corretta",
+      "è individuabile nelle minori informazioni di cui dispone il soggetto economico rispetto all'intermediario finanziario",
+      "è una forma di opportunismo post-contrattuale che si verifica durante il rapporto finanziario che può portare gli individui a perseguire i propri interessi a spese della controparte",
+      "è individuabile nelle minori informazioni di cui dispone il soggetto economico rispetto all'intermediario finanziario"
     ],
     "answerIndex": 3
   },
   {
-    "id": "azi_q3",
-    "topic": "Economia Aziendale",
-    "question": "Nella societa' in accomandita semplice, chi risponde delle obbligazioni sociali:",
+    "id": "intermediari_q2",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa rappresenta lo \"scambio finanziario\" nel sistema finanziario?",
     "choices": [
-      "I soci accomandanti rispondono limitatamente alla quota sottoscritta, mentre i soci accomandatari rispondono illimitatamente e solidalmente.",
-      "Solo la societa' con il proprio patrimonio.",
-      "I soci accomandantari rispondono limitatamente alla quota sottoscritta, mentre i soci accomandanti rispondono illimitatamente e solidalmente.",
-      "Tutti i soci in maniera illimitata."
-    ],
-    "answerIndex": 0
-  },
-  {
-    "id": "azi_q4",
-    "topic": "Economia Aziendale",
-    "question": "In quale modello di corporate governance (tra i seguenti) si ha una struttura proprietaria unitaria:",
-    "choices": [
-      "Public company",
-      "Impresa padronale",
-      "Outsider system",
-      "Impresa a proprieta' ristretta"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "id": "azi_q5",
-    "topic": "Economia Aziendale",
-    "question": "Gli organi di staff sono:",
-    "choices": [
-      "Organi direttivi",
-      "Organi esecutivi",
-      "Organi volitivi",
-      "Organi di consulenza e supporto"
+      "è rappresentato da scambi esclusivamente di moneta legale",
+      "è' lo strumento di pagamento nel sistema dei pagamenti",
+      "è costituito da prestazioni monetarie certe di uguale segno",
+      "è costituito da prestazioni monetarie di segno opposto e distanziate nel tempo"
     ],
     "answerIndex": 3
   },
   {
-    "id": "azi_q6",
-    "topic": "Economia Aziendale",
-    "question": "Gli organi di line sono:",
+    "id": "intermediari_q3",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Gli intermediari finanziari sono:",
     "choices": [
-      "Nessuna delle affermazioni e' esatta",
-      "Organi direttivi",
-      "Organi di staff",
-      "Organi consultivi"
+      "nessuna delle altre risposte è corretta",
+      "operatori per i quali le attività finanziarie costituiscono occasionalmente le prevalenti attività di bilancio",
+      "operatori per i quali le passività finanziarie sono le voci prevalenti di bilancio",
+      "operatori per i quali le attività finanziarie costituiscono tipicamente, e non occasionalmente, le prevalenti attività di bilancio"
     ],
-    "answerIndex": 1
+    "answerIndex": 3
   },
   {
-    "id": "azi_q7",
-    "topic": "Economia Aziendale",
-    "question": "Nella struttura organizzativa multidivisionale il lavoro e' suddiviso, in senso verticale, per:",
+    "id": "intermediari_q4",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa rappresenta l'azzardo morale?",
     "choices": [
-      "Input, ovvero si segue il criterio della specializzazione per risorse",
-      "Nessuna delle affermazioni e' esatta",
-      "Direzione generale, direzione di divisione e direzione di funzione",
-      "Direzione generale e direzione di funzione"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "id": "azi_q8",
-    "topic": "Economia Aziendale",
-    "question": "Le strategie che per l’impresa rispondono alla domanda 'dove operare' (ovvero in quali mercati/settori operare) e sono relative alla scelta delle aree d'affari in cui svolgere la propria attivita', sono le:",
-    "choices": [
-      "Strategie competitive",
-      "Strategie di impresa",
-      "Le strategie di capitalizzazione",
-      "Strategie funzionali"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "id": "azi_q9",
-    "topic": "Economia Aziendale",
-    "question": "I valori assegnati ai prodotti finiti venduti:",
-    "choices": [
-      "Vanno sotto il nome di 'valori di ricavo pluriennale'",
-      "Vanno sotto il nome di 'valori di ricavo'",
-      "Nessuna delle alternative esposte e' esatta",
-      "Vanno sotto il nome di 'valori di ricavo anticipato'"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "id": "azi_q10",
-    "topic": "Economia Aziendale",
-    "question": "Un aumento del denaro in cassa da' luogo ad una variazione:",
-    "choices": [
-      "Aumentativa dei crediti di finanziamento",
-      "Numeraria certa positiva",
-      "Numeraria assimilata positiva",
-      "Diminutiva dei crediti di finanziamento"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "id": "azi_q11",
-    "topic": "Economia Aziendale",
-    "question": "Le operazioni della \"fase di scambio\":",
-    "choices": [
-      "Generano variazioni finanziarie negative",
-      "Nessuna delle alternative proposte e' corretta",
-      "Generano variazioni finanziarie positive",
-      "Generano variazioni economiche negative"
+      "Nessuna delle altre risposte è corretta",
+      "è' individuabile nelle maggiori informazioni di cui dispone il soggetto in surplus finanziario rispetto all'intermediario finanziario",
+      "è una forma di opportunismo post-contrattuale che si verifica durante il rapporto finanziario che può portare gli individui a perseguire i propri interessi a spese della controparte",
+      "è individuabile nelle minori informazioni di cui dispone il soggetto economico rispetto all'intermediario finanziario"
     ],
     "answerIndex": 2
   },
   {
-    "id": "azi_q12",
-    "topic": "Economia Aziendale",
-    "question": "La sommatoria algebrica dei 'valori di costo' e dei 'valori di ricavo' esprime il:",
+    "id": "intermediari_q5",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il funzionamento del sistema finanziario prevede:",
     "choices": [
-      "Il capitale",
-      "Il reddito d'esercizio",
-      "Il reddito",
-      "Il capitale d'esercizio"
+      "il trasferimento del potere di acquisto unicamente tra unità economiche in surplus finanziario",
+      "il trasferimento di risorse finanziarie attraverso l'offerta di attività di risk management",
+      "il trasferimento del potere di acquisto tra unità economiche diverse e tra momenti temporali differenti",
+      "nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q6",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale delle seguenti operazioni non rientra nel circuito indiretto?",
+    "choices": [
+      "Debiti verso le banche",
+      "Crediti verso le banche",
+      "Nessuna delle altre risposte è corretta",
+      "Investimenti diretti in azioni, obbligazioni e altri titoli"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q7",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale delle seguenti operazioni non rientra nel circuito diretto?",
+    "choices": [
+      "Investimenti che passano attraverso investitori istituzionali",
+      "Debiti verso le banche",
+      "Investimenti diretti in azioni, obbligazioni e altri titoli",
+      "Fondi comuni di investimento"
     ],
     "answerIndex": 1
   },
   {
-    "id": "azi_q13",
-    "topic": "Economia Aziendale",
-    "question": "Sono variazioni economiche negative:",
+    "id": "intermediari_q8",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il rapporto contrattuale nel quale entrambe le prestazioni delle parti in causa sono denominate in moneta e scadono in tempi diversi definisce:",
     "choices": [
-      "I costi",
-      "Nessuna delle alternative proposte e' corretta",
-      "I ricavi",
-      "I conferimenti di capitale"
+      "le tipologie di moneta",
+      "i tassi di interesse",
+      "le asimmetrie informative",
+      "le attività finanziarie"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q9",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale dei seguenti non rappresenta un elemento fondamentale delle attività finanziarie?",
+    "choices": [
+      "Il tempo",
+      "L'interesse",
+      "Il rischio",
+      "L’indebitamento"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q10",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama l'operazione che ci dice quanto varrà un certo capitale tra n anni?",
+    "choices": [
+      "Operazione di attualizzazione",
+      "Valore attuale",
+      "Operazione di capitalizzazione",
+      "Nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q11",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama quell'operazione che ci dice quale somma sono disposto a pagare oggi per avere una somma tra n anni?",
+    "choices": [
+      "Montante",
+      "Nessuna delle altre risposte è corretta",
+      "Operazione di capitalizzazione",
+      "Operazione di attualizzazione"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q12",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "La formula di un'operazione di capitalizzazione ?:",
+    "choices": [
+      "nessuna delle altre risposte è corretta",
+      "V0 = Vn(1+i)",
+      "V0 = Vn(1+i)-n",
+      "Vn = V0(1+i)n"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q13",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "La formula di un'operazione di attualizzazione ?:",
+    "choices": [
+      "nessuna delle altre risposte è corretta",
+      "Vn = V0(1+i)n",
+      "Vn = V0(1+i)",
+      "V0 = Vn(1+i)-n"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q14",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nel bilancio-tipo di un'unità economica rappresentata dalla famiglia si osserva che:",
+    "choices": [
+      "nessuna delle altre risposte è corretta",
+      "AF <PF",
+      "AF > PF",
+      "AF > AR e PF > CN"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q15",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nel bilancio-tipo di un'unità economica rappresentata da un'impresa si osserva che:",
+    "choices": [
+      "AF > AR e PF > CN",
+      "AF > PF",
+      "nessuna delle altre risposte è corretta",
+      "AF <PF"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q16",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nel bilancio-tipo di un'unità economica rappresentata dall'intermediario finanziario si osserva che:",
+    "choices": [
+      "AF > PF",
+      "AF > AR e PF > CN",
+      "AF <PF",
+      "nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q17",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quali sono i conti che consentono di determinare i saldi finanziari:",
+    "choices": [
+      "il Conto Patrimoniale, il Conto del Reddito e il Conto del Risparmio e dell'Investimento",
+      "il Conto Patrimoniale e il Conto del Reddito",
+      "è sufficiente il Conto del Risparmio e dell'Investimento",
+      "nessuna delle risposte precedenti è corretta"
     ],
     "answerIndex": 0
   },
   {
-    "id": "azi_q14",
-    "topic": "Economia Aziendale",
-    "question": "Ogni operazioni di provvista e scambio da' luogo a:",
+    "id": "intermediari_q18",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nel canale di intermediazione finanziaria indiretto, gli intermediari finanziari offrono proprie \"passività\" gradite in termini di:",
     "choices": [
-      "Nessuna delle alternative proposte e' esatta",
-      "Variazione nei soli valori originari \"finanziari\"",
-      "Variazione nei valori sia originari \"finanziari\" sia derivati \"economici\"",
-      "Variazione nei soli valori derivati \"economici\""
+      "esclusivamente rischio e rendimento",
+      "costo e durata",
+      "rischio, rendimento e liquidità",
+      "liquidità e durata"
     ],
     "answerIndex": 2
   },
   {
-  "id": "azi_q15",
-  "topic": "Economia Aziendale",
-  "question": "Determinano uscite che misurano l'entita' dei costi:",
-  "choices": [
-    "Nessuna delle alternative proposte e' esatta",
-    "Le \"operazioni di finanziamento\"",
-    "Le \"operazioni di provvista\"",
-    "Le \"operazioni di scambio\""
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q16",
-  "topic": "Economia Aziendale",
-  "question": "Determinano entrate che misurano l'entita' di ricavi:",
-  "choices": [
-    "Le \"operazioni di scambio\"",
-    "Le \"operazioni di finanziamento\"",
-    "Nessuna delle alternative proposte e' esatta",
-    "Le \"operazioni di provvista\""
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q17",
-  "topic": "Economia Aziendale",
-  "question": "L'insieme dei mezzi a disposizione, in un dato momento, di diritto e di fatto, del soggetto aziendale per il perseguimento delle finalita' aziendali, prende il nome di:",
-  "choices": [
-    "Reddito d'impresa",
-    "Capitale d'impresa",
-    "Nessuna delle alternative proposte e' esatta",
-    "Di immobilizzazioni"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q18",
-  "topic": "Economia Aziendale",
-  "question": "Sostituiscono temporaneamente una uscita monetaria e sono espressione del credito mercantile di cui l'azienda gode:",
-  "choices": [
-    "I crediti di funzionamento",
-    "I crediti di finanziamento",
-    "I debiti di funzionamento",
-    "I debiti di finanziamento"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q19",
-  "topic": "Economia Aziendale",
-  "question": "Il reddito ordinario:",
-  "choices": [
-    "Esprime il livello di performance raggiunto dall’impresa producendo quei beni e quei servizi che si e' preposta di realizzare",
-    "Nessuna delle precedenti alternative e' esatta",
-    "In esso si raccolgono fenomeni di tipo occasionale e casuale",
-    "Esprime l’interazione tra i risultati dell’attivita' operativa e gli effetti legati alle scelte di finanziamento che sono state operate per sostenere l’attivita' operativa"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q20",
-  "topic": "Economia Aziendale",
-  "question": "I cicli economici della gestione che pur iniziati nell’esercizio, con l’acquisto di fattori produttivi, risultano ancora sospesi al termine dello stesso esercizio (e cioe' al 31/12 non si sono ancora manifestati i ricavi di vendita dei prodotti ottenuti dai fattori produttivi in questione) danno luogo a:",
-  "choices": [
-    "Nessuna delle affermazioni e' corretta",
-    "Costi sospesi poiché di competenza di esercizi futuri",
-    "Entrate nell’esercizio",
-    "Costi di competenza dell’esercizio in questione"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q21",
-  "topic": "Economia Aziendale",
-  "question": "Si definiscono costi semifissi quei costi:",
-  "choices": [
-    "Nessuna tra le alternative proposte e' esatta",
-    "La cui entita' rimane costante solo in un dato intervallo del volume produttivo",
-    "La cui entita' si modifica sempre in relazione al mutamento del volume produttivo.",
-    "La cui entita' rimane sempre insensibile a mutamenti nel volume produttivo."
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q22",
-  "topic": "Economia Aziendale",
-  "question": "La quantita' di break even point e' 1.500 unita', invece l'azienda produce e vende 1.300 unita'. In una tale circostanza si puo' affermare che:",
-  "choices": [
-    "Nessuna tra le alternative proposte e' esatta",
-    "Certamente sono errati i dati rilevati dalla contabilita'",
-    "L'azienda conseguira' un utile",
-    "L'azienda subira' una perdita"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q23",
-  "topic": "Economia Aziendale",
-  "question": "Nel criterio di ripartizione dei costi comuni su base unica:",
-  "choices": [
-    "Si fa una misurazione obiettiva (tipo prezzo x quantita') delle utilita' del fattore produttivo che sono incorporate nel prodotto venduto",
-    "Nessuna tra le alternative proposte e' esatta",
-    "I costi comuni dell'impresa vengono considerati complessivamente, senza operare alcuna distinzione che tenga conto della loro \"natura\".",
-    "Si distinguono in vari gruppi i diversi costi comuni e, per ogni gruppo, utilizza una base di ripartizione 'ad hoc'."
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q24",
-  "topic": "Economia Aziendale",
-  "question": "I costi che sono attribuibili ad un «oggetto» (prodotto) mediante:",
-  "choices": [
-    "Misurazione obiettiva (ad es. Prezzo x quantita') si dicono costi «speciali»",
-    "Nessuna tra le alternative proposte e' esatta",
-    "Stima soggetta ad arbitrio si dicono costi «speciali»",
-    "Un criterio di ripartizione dei costi comuni si dicono costi «speciali»"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q25",
-  "topic": "Economia Aziendale",
-  "question": "Parlando di categorie di valori che formano il capitale, si puo' affermare che i valori che compongono l’attivo sono i seguenti:",
-  "choices": [
-    "Valori finanziari attivi e valori anticipati di ricavo",
-    "Costi e ricavi d’esercizio oltre ai conferimenti",
-    "Nessuna delle affermazioni e' esatta",
-    "Valori finanziari attivi e valori anticipati di costo"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q26",
-  "topic": "Economia Aziendale",
-  "question": "La vendita, da parte dell’impresa, di prodotti:",
-  "choices": [
-    "Determina dei valori finanziari negativi",
-    "Determina dei valori economici di reddito negativi",
-    "Nessuna delle affermazioni è esatta",
-    "Determina dei valori economici di reddito positivi"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q27",
-  "topic": "Economia Aziendale",
-  "question": "Un R.O.I. (return on investment) pari al 5 % ha il seguente significato:",
-  "choices": [
-    "per ogni 100 € di denaro investito nell’impresa, che è stato reperito a prestito oppure dai soci, la gestione complessiva aziendale genererà 5 € di reddito netto",
-    "per ogni 100 € di denaro investito nell’impresa, che è stato reperito a prestito oppure dai soci, la gestione caratteristica aziendale genererà 5 € di reddito operativo",
-    "per ogni 100 € di denaro investito nell’impresa dai soci (denaro reperito dai soli soci), la gestione complessiva aziendale genererà 5 € di reddito netto",
-    "per ogni 100 € di denaro investito nell’impresa dai soci (denaro reperito dai soli soci), la gestione caratteristica aziendale genererà 5 € di reddito operativo"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q28",
-  "topic": "Economia Aziendale",
-  "question": "Si calcoli la quantità di break-even point (quantità di pareggio), sapendo che i Costi Fissi ammontano a 150, il prezzo di vendita di una singola unità del prodotto è pari a 7 e che il costo variabile unitario (sostenuto mediamente per produrre una singola unità del prodotto) è pari a:",
-  "choices": [
-    "La quantità di break even point è di 20",
-    "La quantità di break even point è di 50",
-    "La quantità di break even point è di 30",
-    "La quantità di break even point è di 100"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q29",
-  "topic": "Economia Aziendale",
-  "question": "Il costo industriale:",
-  "choices": [
-    "risulta dalla somma di tutti i costi speciali, rispetto al prodotto, di natura industriale, ossia afferenti al processo trasformativo",
-    "si ottiene sommando al costo industriale, tutti i restanti costi, speciali o comuni relativi allo svolgimento delle altre attività funzionali dell'impresa, diverse da quella propriamente produttiva (di trasformazione industriale)",
-    "si ottiene sommando, al costo primo i costi comuni, sempre però relativi all'attività di trasformazione industriale",
-    "si ottiene sommando al costo industriale, tutti i restanti costi, speciali o comuni relativi allo svolgimento delle altre attività funzionali dell'impresa, diverse da quella propriamente produttiva (di trasformazione industriale)"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q30",
-  "topic": "Economia Aziendale",
-  "question": "Il costo primo comprende:",
-  "choices": [
-    "Tutti i costi che hanno rilevanza contabile",
-    "Tutti i costi speciali dell’area industriale",
-    "Tutti i costi dell’area industriale",
-    "Tutti gli oneri figurativi"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q31",
-  "topic": "Economia Aziendale",
-  "question": "Il costo economico-tecnico:",
-  "choices": [
-    "si ottiene aggiungendo al costo complessivo gli «oneri figurativi»",
-    "risulta dalla somma di tutti i costi speciali, rispetto al prodotto, di natura industriale, ossia afferenti al processo trasformativo",
-    "si ottiene sommando, al costo primo i costi comuni, sempre però relativi all'attività di trasformazione industriale",
-    "si ottiene sommando al costo industriale, tutti i restanti costi, speciali o comuni relativi allo svolgimento delle altre attività funzionali dell'impresa, diverse da quella propriamente produttiva (di trasformazione industriale)"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q32",
-  "topic": "Economia Aziendale",
-  "question": "I costi parziali:",
-  "choices": [
-    "corrispondono a configurazioni ottenute considerando tutte le voci di costo",
-    "nessuna tra le alternative proposte è esatta",
-    "esprimono configurazioni di costo ottenute considerando solo alcune delle voci di costo relative al prodotto",
-    "corrispondono alla configurazione del costo sostenuto per produrre e vendere la quantità di break even point"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q33",
-  "topic": "Economia Aziendale",
-  "question": "Il costo complessivo (o pieno) comprende:",
-  "choices": [
-    "Gli interessi passivi e non i costi commerciali né gli oneri figurativi",
-    "Nessuna delle affermazioni è esatta",
-    "Gli interessi passivi, i costi commerciali e non gli oneri figurativi",
-    "Gli interessi passivi, i costi commerciali, gli oneri figurativi"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q34",
-  "topic": "Economia Aziendale",
-  "question": "I costi pieni:",
-  "choices": [
-    "Corrispondono a configurazioni ottenute considerando tutte le voci di costo",
-    "Nessuna tra le alternative proposte è esatta",
-    "Corrispondono alla configurazione del costo sostenuto per produrre e vendere la quantità di break even point",
-    "Esprimono configurazioni di costo ottenute considerando solo alcune delle voci di costo relative al prodotto"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q35",
-  "topic": "Economia Aziendale",
-  "question": "Il costo industriale comprende:",
-  "choices": [
-    "I costi commerciali",
-    "I costi amministrativi",
-    "I costi tributari",
-    "Il costo primo"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q36",
-  "topic": "Economia Aziendale",
-  "question": "Il costo complessivo:",
-  "choices": [
-    "Risulta dalla somma di tutti i costi speciali, rispetto al prodotto, di natura industriale, ossia afferenti al processo trasformativo",
-    "Si ottiene sommando al costo industriale, tutti i restanti costi, speciali o comuni relativi allo svolgimento delle altre attività funzionali dell'impresa, diverse da quella propriamente produttiva (di trasformazione industriale)",
-    "Si ottiene sommando, al costo primo i costi comuni, sempre però relativi all'attività di trasformazione industriale",
-    "Risulta dalla somma di tutti i costi speciali, rispetto al prodotto, di natura industriale, ossia afferenti al processo trasformativo"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q37",
-  "topic": "Economia Aziendale",
-  "question": "Il margine lordo di contribuzione può essere inteso come:",
-  "choices": [
-    "l'importo che residua dopo che i ricavi delle vendite hanno coperto i costi fissi e che si rende disponibile per la copertura dei costi variabili",
-    "nessuna tra le alternative proposte è esatta",
-    "l'importo che residua dopo che i ricavi delle vendite hanno coperto i costi variabili e che si rende disponibile per la copertura dei costi fissi",
-    "l'importo che residua dopo che i ricavi delle vendite hanno coperto i costi comuni e che si rende disponibile per la copertura dei costi speciali"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q38",
-  "topic": "Economia Aziendale",
-  "question": "Il margine lordo di contribuzione unitario si può calcolare come:",
-  "choices": [
-    "nessuna tra le alternative proposte è esatta",
-    "margine lordo di contribuzione totale meno unità di prodotto vendute",
-    "margine lordo di contribuzione totale moltiplicato unità di prodotto vendute",
-    "margine lordo di contribuzione totale diviso unità di prodotto vendute"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q39",
-  "topic": "Economia Aziendale",
-  "question": "L’affermazione seguente: La produzione del prodotto “A” fornisce un Margine Lordo di Contribuzione pari a 1000”, significa che:",
-  "choices": [
-    "1000 è l’importo che residua dopo che i ricavi delle vendite hanno coperto i Costi variabili sostenuti per realizzare i prodotti venduti; tale importo di 1000 si rende disponibile per la copertura dei costi fissi",
-    "1000 è l’importo che residua dopo che i ricavi delle vendite hanno coperto i Costi Fissi aziendali; tale importo di 1000 si rende disponibile per la copertura dei costi variabili",
-    "Nessuna delle affermazioni è esatta",
-    "1000 è anche il reddito operativo"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q40",
-  "topic": "Economia Aziendale",
-  "question": "L'equilibrio economico oggettivo è sintetizzabile nella seguente espressione algebrica:",
-  "choices": [
-    "Ricavi = Costi + Oneri figurativi",
-    "Ricavi <Costi",
-    "nessuna delle alternative proposte è esatta",
-    "Ricavi = Costi"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q41",
-  "topic": "Economia Aziendale",
-  "question": "Il principio del duplice aspetto sancisce:",
-  "choices": [
-    "La somma delle attivita' deve uguagliare la somma delle passivita'",
-    "Nessuna delle altre risposte",
-    "La somma di tutti gli investimenti di un'azienda deve essere finanziata dalle due tipologie di fonti: passivita' e patrimonio netto",
-    "La somma di tutti gli investimenti di un'azienda deve essere finanziata dal patrimonio netto"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q42",
-  "topic": "Economia Aziendale",
-  "question": "Dal principio della misurazione monetaria si evince uno dei limiti della contabilita'. Quale?",
-  "choices": [
-    "Gli aspetti 'intangibili' non possono essere rappresentati dalla contabilita'",
-    "La misurazione monetaria non puo' essere considerata l'unica misurazione utilizzabile",
-    "Nessuna delle altre risposte",
-    "La misurazione monetaria non considera le diverse valute"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q43",
-  "topic": "Economia Aziendale",
-  "question": "Per quale principio l'uguaglianza tra attivita' e passivita' + patrimonio netto e' sempre garantita?",
-  "choices": [
-    "Per il principio della prospettiva di funzionamento",
-    "Per il principio del duplice aspetto",
-    "Nessuna delle altre risposte",
-    "Per il principio della misurazione monetaria"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q44",
-  "topic": "Economia Aziendale",
-  "question": "Il principio di identita' giuridica distinta sancisce:",
-  "choices": [
-    "Asserisce che la contabilita' fa riferimento alle aziende, considerate distintamente dalle persone che le possiedono",
-    "Asserisce che il bilancio include le risorse dell'azienda e delle persone che la possiedono",
-    "Asserisce che la contabilita' fa riferimento alle aziende, considerate distintamente dalle persone che le possiedono, ma solo nelle passivita'",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q46",
-  "topic": "Economia Aziendale",
-  "question": "Il fair value e' certo:",
-  "choices": [
-    "Mai, ha sempre un grado di soggettivita'",
-    "Nella data in cui avviene l'acquisto",
-    "A chiusura del bilancio",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q47",
-  "topic": "Economia Aziendale",
-  "question": "Il principio della misurazione monetaria prevede:",
-  "choices": [
-    "Che si possano sommare quantita' riferite a risorse di diversa natura se e solo se, siano misurate con gli stessi criteri di valutazione",
-    "Che si possano sommare quantita' riferite a risorse di diversa natura se e solo se, siano espresse con una unita' di misura omogenea",
-    "Che si possano sommare quantita' riferite a risorse di diversa natura se e solo se, abbiano anche la medesima destinazione",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q48",
-  "topic": "Economia Aziendale",
-  "question": "I principi contabili internazionali (IAS/IFRS) prevedono la possibilita' che:",
-  "choices": [
-    "Le attivita' aziendali siano valorizzate al valore corrente",
-    "Le attivita' aziendali siano valorizzate al valore di acquisto",
-    "Nessuna delle altre risposte",
-    "Tutte le risposte sono vere"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q49",
-  "topic": "Economia Aziendale",
-  "question": "L'armonizzazione contabile:",
-  "choices": [
-    "E’ un intervento che si attua in azienda, finalizzato ad armonizzare gli strumenti contabili",
-    "E’ un intervento nato dall'iniziativa del legislatore nazionale",
-    "E’ un intervento nato come effetto della globalizzazione",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q50",
-  "topic": "Economia Aziendale",
-  "question": "Una risorsa per essere iscritta alle attivita' patrimoniali deve avere:",
-  "choices": [
-    "Controllabilita', valore economico, costo misurabile",
-    "Controllabilita', valore economico",
-    "Controllabilita', valore economico, confrontabilita'",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q51",
-  "topic": "Economia Aziendale",
-  "question": "Secondo la normativa italiana, il requisito della controllabilita':",
-  "choices": [
-    "Prevede che un bene possa essere inserito tra le attivita' di un'azienda solo se di sua proprieta'",
-    "Nessuna delle altre risposte",
-    "Prevede la possibilita' di controllare i valori a cui e' stato contabilizzato il patrimonio attivo",
-    "Prevede il valore contabilizzato sia verificabile solo secondo la normativa nazionale"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q52",
-  "topic": "Economia Aziendale",
-  "question": "Le fonti permanenti (o capitale permanente) e' dato:",
-  "choices": [
-    "Dalla somma di patrimonio netto e passivita' correnti",
-    "Dalla somma di attivita' e passivita'",
-    "Dalla somma di patrimonio netto e passivita' consolidate",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q53",
-  "topic": "Economia Aziendale",
-  "question": "In contabilita' quando e come si stabilisce cosa e' «rilevante»?",
-  "choices": [
-    "Quando l'evento puo' influenzare una decisione dei destinatari dei documenti di Bilancio",
-    "Tutte le volte che un'azienda ha un costo o un ricavo",
-    "Sancisce che i proventi e i costi sono rilevanti solo quando sono ragionevolmente certi",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q54",
-  "topic": "Economia Aziendale",
-  "question": "L'indice di durata dei crediti:",
-  "choices": [
-    "Nessuna delle altre risposte",
-    "Rappresenta il credito medio concesso ai propri clienti",
-    "Rappresenta il numero dei giorni di dilazione mediamente concesso ai propri clienti per l'incasso",
-    "Rappresenta il numero dei giorni medio tra un provento e l'altro"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q55",
-  "topic": "Economia Aziendale",
-  "question": "L'inventario fisico e' utile a:",
-  "choices": [
-    "Svalutare il magazzino iniziale del periodo successivo",
-    "Nessuna delle altre risposte",
-    "Valorizzare il magazzino iniziale del periodo successivo",
-    "Non ha alcuna altra funzione"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q56",
-  "topic": "Economia Aziendale",
-  "question": "Quali sono i limiti dell'indice di durata dei crediti?",
-  "choices": [
-    "Presume che le vendite siano distribuite uniformemente durante tutto l'anno e che la dilatazione concessa sia la stessa per tutti i clienti",
-    "Presume che il credito e la dilatazione concessa sia la stessa per tutti i clienti",
-    "Presume che le vendite siano distribuite uniformemente durante tutto l'anno e che il credito concesso sia lo stesso per tutti i clienti",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q57",
-  "topic": "Economia Aziendale",
-  "question": "Cosa indica l'indice di durata dei crediti?",
-  "choices": [
-    "Nessuna delle altre risposte",
-    "Rappresenta il credito medio concesso ai propri clienti",
-    "Rappresenta il numero dei giorni di dilazione mediamente concesso ai propri clienti per l'incasso",
-    "Rappresenta il numero dei giorni medio tra un provento e l'altro"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q58",
-  "topic": "Economia Aziendale",
-  "question": "Cosa deve avvenire affinché un costo sia considerato di competenza dell'esercizio?",
-  "choices": [
-    "I costi sono di competenza dell'anno in cui vengono acquistate le materie prime",
-    "I costi sono di competenza dell'anno in cui i prodotti con essi realizzati sono anche venduti",
-    "Nessuna delle altre risposte",
-    "I costi sono di competenza dell'anno in cui si ha l'esborso monetario"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q59",
-  "topic": "Economia Aziendale",
-  "question": "Cosa prevede il principio di correlazione tra costi e ricavi?",
-  "choices": [
-    "Nessuna delle altre risposte",
-    "I costi associati ai ricavi di un esercizio vanno contabilizzati nello stesso momento",
-    "I costi associati ai ricavi di un esercizio vanno contabilizzati nel periodo che si realizzano",
-    "I costi associati ai ricavi di un esercizio vanno contabilizzati in quello stesso periodo"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q60",
-  "topic": "Economia Aziendale",
-  "question": "C'e' simmetria tra costi e relative uscite di cassa? Perché?",
-  "choices": [
-    "Nessuna delle altre risposte",
-    "Si, perché i costi devono essere contabilizzati nell'esercizio in cui si ha l'uscita di cassa",
-    "Si, perché nel momento in cui si ha un'uscita di cassa vengono contabilizzati i costi",
-    "No, perché i costi vengono contabilizzati quando vengono venduti i prodotti con essi realizzati"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q61",
-  "topic": "Economia Aziendale",
-  "question": "Cosa si intende per costo?",
-  "choices": [
-    "Il costo abbatte solo il patrimonio netto",
-    "Nessuna delle altre risposte",
-    "Il costo abbatte solo l'utile dell'esercizio",
-    "Il costo abbatte l'utile dell'esercizio e quindi il patrimonio netto"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q62",
-  "topic": "Economia Aziendale",
-  "question": "Qual è la differenza tra costi di produzione e costo del venduto di un'azienda?",
-  "choices": [
-    "Non vi è alcuna differenza tra costi di produzione e costo del venduto",
-    "Nessuna delle altre risposte",
-    "Il totale dei costi di produzione e il costo del venduto vengono contabilizzati in momenti diversi",
-    "Il totale dei costi di produzione include anche i costi sostenuti per generare il magazzino, mentre il costo del venduto considera soltanto i costi sostenuti per ottenere la produzione che si è venduta."
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q63",
-  "topic": "Economia Aziendale",
-  "question": "Cosa si intende per costo del venduto?",
-  "choices": [
-    "Nessuna delle altre risposte",
-    "Si intende il costo della produzione venduta, e quindi non si tiene conto della produzione realizzata ma invenduta e conservata in magazzino",
-    "Si intende il costo della produzione venduta, e quindi si tiene conto della produzione realizzata",
-    "Si intende il costo del prodotto venduto."
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q64",
-  "topic": "Economia Aziendale",
-  "question": "Cos'è il criterio del costo specifico?",
-  "choices": [
-    "Nessuna delle altre risposte",
-    "Il criterio del costo specifico può essere applicato solo quando il costo delle materie o delle merci sia identificabile agevolmente in modo diretto",
-    "Il criterio del costo specifico può essere applicato quando si vuole calcolare il costo del venduto",
-    "Il criterio del costo specifico può essere applicato anche quando il costo delle materie o delle merci non è identificabile in modo diretto"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q65",
-  "topic": "Economia Aziendale",
-  "question": "Cosa si intende per metodo indiretto per il calcolo del costo del venduto?",
-  "choices": [
-    "Tale metodo presume che i prodotti che sono stati disponibili per la vendita durante un periodo amministrativo",
-    "Tale metodo viene utilizzato quando è possibile avere un magazzino perpetuo",
-    "Nessuna delle altre risposte",
-    "Tale metodo presume che i prodotti che non sono stati disponibili per la vendita durante un periodo amministrativo, al termine dell'anno si siano tradotti o in magazzino finale o in vendita"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q66",
-  "topic": "Economia Aziendale",
-  "question": "Qual è la periodicità richiesta per l'inventario fisico per valorizzare il magazzino iniziale del periodo successivo?",
-  "choices": [
-    "Mensilmente",
-    "Nessuna delle altre risposte",
-    "Trimestralmente",
-    "Annualmente"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q67",
-  "topic": "Economia Aziendale",
-  "question": "Perché per il calcolo del costo del venduto è necessario effettuare un inventario fisico?",
-  "choices": [
-    "L'inventario fisico permette di calcolare indirettamente il costo dei prodotti che sono stati venduti, in quanto non è possibile iscrivere ogni articolo al costo",
-    "Nessuna delle altre risposte",
-    "L'inventario fisico permette di calcolare indirettamente il costo dei prodotti che sono stati venduti, in quanto ogni articolo è iscritto al costo",
-    "L'inventario fisico permette di calcolare direttamente il costo dei prodotti che sono stati venduti, in quanto ogni articolo è iscritto al costo"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q68",
-  "topic": "Economia Aziendale",
-  "question": "Quali altre utilità ha l'inventario fisico?",
-  "choices": [
-    "Svalutare il magazzino iniziale del periodo successivo",
-    "Nessuna delle altre risposte",
-    "Non ha alcuna altra funzione",
-    "Valorizzare il magazzino iniziale del periodo successivo"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q69",
-  "topic": "Economia Aziendale",
-  "question": "Qual è il ruolo dell'inventario perpetuo per il calcolo del costo del venduto?",
-  "choices": [
-    "Avere una contabilità sommaria del magazzino durante tutto l'esercizio in corso",
-    "Avere una contabilità del magazzino che comunque non è in grado di attribuire i relativi costi specifici",
-    "Nessuna delle altre risposte",
-    "Avere una contabilità puntuale del magazzino, in grado di rilevare tutti i prelevamenti e di attribuire i relativi costi specifici"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q70",
-  "topic": "Economia Aziendale",
-  "question": "Quale è il presupposto sul quale si basa il metodo indiretto per il calcolo del magazzino?",
-  "choices": [
-    "Quando si vuole velocizzare l'attività di valutazione del magazzino",
-    "Quando non si ha a disposizione un software idoneo",
-    "Si presuppone un basso numero di articoli di elevato valore",
-    "Nessuna delle altre risposte"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q71",
-  "topic": "Economia Aziendale",
-  "question": "Quando è consigliabile utilizzare il metodo indiretto per il calcolo del costo del venduto?",
-  "choices": [
-    "Quando non si ha a disposizione un software idoneo",
-    "Nessuna delle altre risposte",
-    "Quando si hanno numerosi articoli di basso valore, che non permettono di avere un registro di magazzino perpetuo",
-    "Quando si vuole velocizzare l'attività di valutazione del magazzino"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q72",
-  "topic": "Economia Aziendale",
-  "question": "Il rendiconto finanziario secondo il metodo indiretto prevede, tra l'altro, che:",
-  "choices": [
-    "Nessuna delle altre risposte",
-    "Tutti i costi che hanno generato una uscita di cassa sono sottratti dal risultato di esercizio, mentre tutti i ricavi che hanno generato una entrata di cassa, sono aggiunti al risultato di esercizio",
-    "Tutti i costi che hanno generato una uscita di cassa (ad es. gli ammortamenti) sono aggiunti al risultato di esercizio, mentre tutti i ricavi che hanno generato una entrata di cassa, sono sottratti dal risultato di esercizio",
-    "L'aumento di una attività fissa o circolante implica un aumento della liquidità ed è sottratto dal risultato di esercizio, mentre la diminuzione implica una diminuzione della liquidità ed è aggiunto al risultato di periodo"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q73",
-  "topic": "Economia Aziendale",
-  "question": "Relativamente alla organizzazione aziendale la macro-struttura:",
-  "choices": [
-    "riguarda la struttura dei costi",
-    "riguarda la struttura dei ricavi",
-    "non riguarda l’insieme dei ruoli o delle posizioni o delle varie funzioni in cui si articola il dato modello organizzativo, e si estrinseca, più in particolare, nella divisione del lavoro della componente personale",
-    "riguarda l’insieme dei ruoli o delle posizioni o delle varie funzioni in cui si articola il dato modello organizzativo, e si estrinseca, più in particolare, nella divisione del lavoro della componente personale di decisione, di coordinamento e controllo del personale presente in azienda"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q74",
-  "topic": "Economia Aziendale",
-  "question": "Relativamente alla organizzazione aziendale i meccanismi operativi:",
-  "choices": [
-    "riguardano i principi contabili aziendali",
-    "riguardano l’insieme dei ruoli o delle posizioni o delle varie funzioni in cui si articola il dato modello organizzativo, e si estrinseca, più in particolare, nella divisione del lavoro della componente personale",
-    "riguardano, invece, le modalità, le regole con cui i vari operatori interagiscono in azienda e riguardano i processi di comunicazione, di decisione, di coordinamento e controllo del personale presente in azienda",
-    "riguardano le operazioni di gestione ordinaria"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q75",
-  "topic": "Economia Aziendale",
-  "question": "Le strutture organizzative burocratiche:",
-  "choices": [
-    "sono strutture essenzialmente elastiche, caratterizzate da meccanismi formali",
-    "sono strutture essenzialmente rigide, caratterizzate da meccanismi informali",
-    "sono strutture essenzialmente elastiche",
-    "sono strutture essenzialmente rigide, caratterizzate da meccanismi formali"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q76",
-  "topic": "Economia Aziendale",
-  "question": "Le strutture organizzative organiche:",
-  "choices": [
-    "sono strutture non organizzative",
-    "sono rigide e formali",
-    "sono meno rigide e più pronte alla variabilità aziendale",
-    "sono legate alla variazione ambientale"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q77",
-  "topic": "Economia Aziendale",
-  "question": "Gli organi di Line svolgono:",
-  "choices": [
-    "funzioni di strategia",
-    "funzioni non organiche con finalità secondarie",
-    "funzioni organiche con finalità primarie",
-    "funzioni prettamente burocratiche"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q78",
-  "topic": "Economia Aziendale",
-  "question": "Gli organi di Staff svolgono:",
-  "choices": [
-    "funzioni non organiche con finalità secondarie",
-    "funzioni di strategia",
-    "funzioni organiche con finalità primarie",
-    "funzioni prettamente burocratiche"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q79",
-  "topic": "Economia Aziendale",
-  "question": "Le funzioni organiche rispondono:",
-  "choices": [
-    "al principio dell’efficacia strategica",
-    "al principio dell’efficacia contabile",
-    "al principio dell’efficacia operativa",
-    "al principio dell’efficacia sociale"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q80",
-  "topic": "Economia Aziendale",
-  "question": "Le funzioni organiche rispondono:",
-  "choices": [
-    "al principio dell’efficacia strategica",
-    "al principio dell’efficacia contabile",
-    "al principio dell’efficacia opertaiva",
-    "al principio dell’efficacia sociale"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q81",
-  "topic": "Economia Aziendale",
-  "question": "Le funzioni di line, invece, che costituiscono la struttura portante, vitale dell’azienda, rappresentate da:",
-  "choices": [
-    "Produzione e Vendite",
-    "Vendite e Acquisti",
-    "Amministrazione contabile",
-    "Acquisti, Vendite, Ricerca e Sviluppo, Produzione, Progettazione"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q82",
-  "topic": "Economia Aziendale",
-  "question": "Il carattere dell'autonomia per l'azienda significa che:",
-  "choices": [
-    "essa ha bisogno di economie esterne",
-    "trova in sé la capacità di vivere e svilupparsi per il miglior conseguimento delle proprie finalità, senza il sistematico ricorso, ove ne avesse bisogno, ad economie esterne",
-    "riesce a svilupparsi in autonomia ricorrendo ad economie esterne",
-    "si sviluppa in autonomia la sola parte organizzativa"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q83",
-  "topic": "Economia Aziendale",
-  "question": "Il carattere dell'equifinalità dell'azienda:",
-  "choices": [
-    "sintetizza l'attitudine della data azienda a conseguire diverse situazioni finali partendo da combinazioni produttive, commerciali o distributive differenti, e, quindi, combinando variamente capitale e lavoro",
-    "sintetizza l'attitudine della data azienda a conseguire le stesse situazioni finali partendo da combinazioni produttive, commerciali o distributive differenti, e, quindi, combinando variamente capitale e lavoro",
-    "sintetizza l'attitudine della data azienda a non conseguire le stesse situazioni finali partendo da combinazioni produttive, commerciali o distributive differenti, e, quindi, combinando variamente capitale e lavoro",
-    "sintetizza l'attitudine della data azienda a combinare variamente capitale e lavoro"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q84",
-  "topic": "Economia Aziendale",
-  "question": "Con il termine finalismo aziendale si intende:",
-  "choices": [
-    "la massima espressione del soggetto economico in tema di bilancio",
-    "la massima espressione del soggetto economico in tema di strategie",
-    "la massima espressione del soggetto economico in tema di contabilità",
-    "la massima espressione del soggetto economico in tema di marketing"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q85",
-  "topic": "Economia Aziendale",
-  "question": "Le strategie di flessibilità:",
-  "choices": [
-    "sono riferite alla struttura aziendale",
-    "sono riferite all’ambiente di riferimento",
-    "sono riferite alla contabilità",
-    "sono riferite al marketing"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q86",
-  "topic": "Economia Aziendale",
-  "question": "Le strategie di dominanza:",
-  "choices": [
-    "riferite all’ambiente di riferimento",
-    "sono riferite alla struttura aziendale",
-    "sono riferite alla contabilità",
-    "sono riferite al marketing"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q87",
-  "topic": "Economia Aziendale",
-  "question": "Le strategie di flessibilità riguardano:",
-  "choices": [
-    "strategie del personale, strategie economico-finanziarie, strategie organizzative",
-    "strategie di portafoglio e strategie competitive",
-    "strategie del personale e strategie competitive",
-    "strategie organizzative e strategie di portafoglio"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q88",
-  "topic": "Economia Aziendale",
-  "question": "Le strategie di dominanza riguardano:",
-  "choices": [
-    "strategie del personale, strategie economico-finanziarie, strategie organizzative",
-    "strategie di portafoglio e strategie competitive",
-    "strategie del personale e strategie competitive",
-    "strategie organizzative e strategie di portafoglio"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q89",
-  "topic": "Economia Aziendale",
-  "question": "l’Orientamento Strategico di Fondo (OSF) è costituito:",
-  "choices": [
-    "dalle idee, dalle scelte economiche",
-    "dalle idee, dalle convinzioni di fondo, dai valori custoditi dagli uomini chiave d’impresa",
-    "dai valori etici dell'ambiente esterno",
-    "dall'orientamento politico"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q90",
-  "topic": "Economia Aziendale",
-  "question": "La focalizzazione:",
-  "choices": [
-    "viene ottenuta focalizzando l’attenzione, ad ogni livello dell’organizzazione aziendale, sulla razionalizzazione dei processi interni, attraverso l’adozione di piani di riduzione di costo e sul loro stretto monitoraggio, minimizzando i costi nelle varie aree aziendali",
-    "consiste nel ricercare una posizione di vantaggio nei costi o di differenziazione in un’area delimitata, una cosiddetta “nicchia di mercato”",
-    "si concretizza nella realizzazione di un prodotto o dell’erogazione di un servizio con un carattere di unicità che lo distingua dalla concorrenza",
-    "consiste nel ricercare il miglior costo del mercato"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q91",
-  "topic": "Economia Aziendale",
-  "question": "La differenziazione:",
-  "choices": [
-    "si concretizza nella realizzazione di un prodotto o dell’erogazione di un servizio con un carattere di unicità che lo distingua dalla concorrenza",
-    "viene ottenuta focalizzando l’attenzione, ad ogni livello dell’organizzazione aziendale, sulla razionalizzazione dei processi interni, attraverso l’adozione di piani di riduzione di costo e sul loro stretto monitoraggio, minimizzando i costi nelle varie aree aziendali",
-    "consiste nel ricercare una posizione di vantaggio nei costi o di differenziazione in un’area delimitata, una cosiddetta “nicchia di mercato”",
-    "consiste nel ricercare il miglior costo di produzione"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q92",
-  "topic": "Economia Aziendale",
-  "question": "La compagnia irlandese Ryanair è un chiaro esempio di strategia:",
-  "choices": [
-    "di focalizzazione orientata al costo",
-    "di differenziazione",
-    "di focalizzazione orientata alla differenziazione",
-    "di leadership di costo"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q93",
-  "topic": "Economia Aziendale",
-  "question": "“Think different” è uno dei più famosi slogan pubblicitari della Apple risponde ai criteri della strategia:",
-  "choices": [
-    "di focalizzazione orientata al costo",
-    "di differenziazione",
-    "di focalizzazione orientata alla differenziazione",
-    "di leadership di costo"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q94",
-  "topic": "Economia Aziendale",
-  "question": "Affinchè la differenziazione possa determinare un vantaggio competitivo bisogna tener conto di alcune condizioni:",
-  "choices": [
-    "unicità, percezione dell'unicità e sostenibilità economica",
-    "unicità, percezione dell'unicità",
-    "percezione dell'unicità e sostenibilità economica",
-    "unicità, sostenibilità economica"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q95",
-  "topic": "Economia Aziendale",
-  "question": "La catena del valore è definita come:",
-  "choices": [
-    "uno strumento di contabilità analitica",
-    "una leva del marketing mix",
-    "uno strumento di analisi delle vendite",
-    "lo strumento per l’analisi delle attività e delle relazioni tramite cui l’azienda crea valore."
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q96",
-  "topic": "Economia Aziendale",
-  "question": "All’interno della catena del valore si inseriscono una serie di attività distinte tra:",
-  "choices": [
-    "di acquisto e vendita",
-    "di investimento e finanziamento",
-    "primarie e secondarie",
-    "amministrative ed organizzative"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q97",
-  "topic": "Economia Aziendale",
-  "question": "Le alleanze strategiche possono essere:",
-  "choices": [
-    "orizzontali, verticali",
-    "solo trasversali",
-    "orizzontali, verticali e trasversali",
-    "solo verticali"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q98",
-  "topic": "Economia Aziendale",
-  "question": "Le alleanze orizzontali:",
-  "choices": [
-    "sono accordi tra imprese e/o soggetti presenti in settori diversi, le cui attività non fanno parte della medesima filiera produttiva",
-    "sono accordi tra imprese e/o soggetti che operano nello stesso settore ma svolgono attività differenti.",
-    "sono accordi tra imprese e/o soggetti presenti in settori diversi, le cui attività fanno parte della medesima filiera produttiva",
-    "sono accordi di cooperazione tra imprese e/o soggetti che operano nello stesso settore e svolgono le medesime attività"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q99",
-  "topic": "Economia Aziendale",
-  "question": "Le alleanze verticali:",
-  "choices": [
-    "sono accordi tra imprese e/o soggetti che operano nello stesso settore ma svolgono attività differenti.",
-    "sono accordi tra imprese e/o soggetti presenti in settori diversi, le cui attività non fanno parte della medesima filiera produttiva",
-    "sono accordi tra imprese e/o soggetti che operano nello stesso settore e svolgono le stesse attività",
-    "sono accordi tra imprese e/o soggetti presenti in settori uguali, le cui attività fanno parte della medesima filiera produttiva"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q100",
-  "topic": "Economia Aziendale",
-  "question": "Le alleanze trasversali:",
-  "choices": [
-    "sono accordi di cooperazione tra imprese e/o soggetti che operano nello stesso settore e svolgono le medesime attività",
-    "sono accordi di cooperazione tra soggetti che svolgono differenti attività",
-    "sono accordi tra imprese e/o soggetti che operano nello stesso settore ma svolgono attività differenti.",
-    "sono accordi tra imprese e/o soggetti presenti in settori diversi, le cui attività non fanno parte della medesima filiera produttiva"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q101",
-  "topic": "Economia Aziendale",
-  "question": "L’impresa padronale:",
-  "choices": [
-    "è caratterizzata da una compagine azionaria stabile e concentrata in pochi soggetti, tipica del modello storico della grande impresa italiana",
-    "è caratterizzata da una compagine di azionisti articolata, composita, senza posizioni dominanti di controllo ma fedele, almeno nel suo nucleo stabile. È il modello di impresa “renana”",
-    "si caratterizza per la polverizzazione del capitale tra una moltitudine di azionisti eterogenei e per una elevatissima velocità di circolazione delle azioni.",
-    "nessuna delle precedenti"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q102",
-  "topic": "Economia Aziendale",
-  "question": "Le scritture di ammortamento sono:",
-  "choices": [
-    "scritture di gestione ordinaria",
-    "scritture di programmazione",
-    "scritture di completamento",
-    "scritture di assestamento"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q103",
-  "topic": "Economia Aziendale",
-  "question": "La rilevazione di ratei attivi e passivi configura scritture:",
-  "choices": [
-    "di ammortamento",
-    "di integrazione",
-    "di rettifica",
-    "di completamento"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q104",
-  "topic": "Economia Aziendale",
-  "question": "La rilevazione di risconti attivi e passivi configura scritture:",
-  "choices": [
-    "di ammortamento",
-    "di integrazione",
-    "di rettifica",
-    "di completamento"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q105",
-  "topic": "Economia Aziendale",
-  "question": "La rilevazione di crediti da liquidare configura scritture:",
-  "choices": [
-    "di ammortamento",
-    "di integrazione",
-    "di rettifica",
-    "di completamento"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q106",
-  "topic": "Economia Aziendale",
-  "question": "La rilevazione e valutazione delle rimanenze finali configura scritture:",
-  "choices": [
-    "di ammortamento",
-    "di integrazione",
-    "di rettifica",
-    "di completamento"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q107",
-  "topic": "Economia Aziendale",
-  "question": "La svalutazione dei crediti configura scritture:",
-  "choices": [
-    "di ammortamento",
-    "di integrazione",
-    "di rettifica",
-    "di completamento"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q108",
-  "topic": "Economia Aziendale",
-  "question": "La determinazione e rilevazione della quota di TFR configura scritture:",
-  "choices": [
-    "di ammortamento",
-    "di integrazione",
-    "di rettifica",
-    "di completamento"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q109",
-  "topic": "Economia Aziendale",
-  "question": "Il just in time consente di contrarre:",
-  "choices": [
-    "i tempi di produzione",
-    "i costi di magazzinaggio",
-    "i tempi di approvvigionamento",
-    "i tempi di dilazione di pagamento concessi ai clienti"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q110",
-  "topic": "Economia Aziendale",
-  "question": "Il ciclo economico ha inizio con:",
-  "choices": [
-    "il sostenimento dei costi e termina con il conseguimento dei ricavi",
-    "l'avvio della produzione e termina con il conseguimento dei ricavi",
-    "il pagamento degli acquisti e termina con la riscossione delle vendite",
-    "il sostenimento dei costi e termina con la riscossione delle vendite"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q111",
-  "topic": "Economia Aziendale",
-  "question": "La conversione di obbligazioni in azioni della società provoca:",
-  "choices": [
-    "un aumento del patrimonio netto",
-    "una diminuzione del patrimonio netto",
-    "nessuna modifica del patrimonio netto",
-    "nessuna modifica del capitale sociale"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q112",
-  "topic": "Economia Aziendale",
-  "question": "Il diritto di opzione:",
-  "choices": [
-    "tende a tutelare i vecchi azionisti",
-    "non può essere ceduto a terzi",
-    "viene corrisposto dai nuovi azionisti agli amministratori dell'azienda",
-    "viene corrisposto dai vecchi azionisti agli amministratori dell'azienda"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q113",
-  "topic": "Economia Aziendale",
-  "question": "Il decremento delle rimanenze di merci partecipa alla formazione del risultato economico:",
-  "choices": [
-    "nel costo della produzione con segno positivo",
-    "nel costo della produzione con segno negativo",
-    "nel valore della produzione con segno positivo",
-    "nel valore della produzione con segno negativo"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q114",
-  "topic": "Economia Aziendale",
-  "question": "Se il valore di cessione di un bene strumentale è inferiore al suo valore contabile è necessario rilevare:",
-  "choices": [
-    "una minusvalenza straordinaria",
-    "una minusvalenza ordinaria",
-    "una plusvalenza ordinaria",
-    "una plusvalenza straordinaria"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q115",
-  "topic": "Economia Aziendale",
-  "question": "Le spese di manutenzione e riparazione eseguite da terzi:",
-  "choices": [
-    "sono deducibili nella misura del 5% del valore dei beni ammortizzabili risultanti all'inizio dell'esercizio",
-    "sono deducibili nella misura del 5% del valore dei beni a cui si riferiscono",
-    "non sono deducibili",
-    "sono interamente deducibili"
-  ],
-  "answerIndex": 3
-},
-{
-  "id": "azi_q116",
-  "topic": "Economia Aziendale",
-  "question": "Nelle imprese industriali il costo del venduto è formato dal seguente aggregato:",
-  "choices": [
-    "esistenze iniziali + acquisti – rimanenze finali",
-    "valore della produzione – costi della produzione",
-    "esistenze iniziali + acquisti + costi di produzione – rimanenze finali",
-    "esistenze iniziali + acquisti – rimanenze finali + costi commerciali"
-  ],
-  "answerIndex": 2
-},
-{
-  "id": "azi_q117",
-  "topic": "Economia Aziendale",
-  "question": "Il pagamento dei dividendi agli azionisti costituisce:",
-  "choices": [
-    "una fonte di risorse finanziarie",
-    "un impiego di risorse finanziarie",
-    "un costo monetario",
-    "un costo non monetario"
-  ],
-  "answerIndex": 1
-},
-{
-  "id": "azi_q118",
-  "topic": "Economia Aziendale",
-  "question": "Il seguente progetto: tempo 0 30 flussi 3.5 −50 ha un TIR pari a:",
-  "choices": [
-    "9,9269",
-    "7,0244%",
-    "1,5342%",
-    "12,22%"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q119",
-  "topic": "Economia Aziendale",
-  "question": "La capitalizzazione delle riserve comporta:",
-  "choices": [
-    "nessun flusso finanziario",
-    "un aumento del patrimonio circolante netto",
-    "un aumento del patrimonio netto",
-    "un aumento delle disponibilità monetarie nette"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q120",
-  "topic": "Economia Aziendale",
-  "question": "Il cash flow operazionale:",
-  "choices": [
-    "rappresenta la disponibilità monetaria netta creata dall'attività operativa",
-    "rappresenta la disponibilità monetaria netta creata dalla gestione finanziaria",
-    "coincide con il reddito d'esercizio",
-    "coincide con il risultato della gestione finanziaria"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q121",
-  "topic": "Economia Aziendale",
-  "question": "Il risarcimento assicurativo per un incendio sui beni di magazzino rappresenta:",
-  "choices": [
-    "una sopravvenienza attiva straordinaria",
-    "una sopravvenienza attiva ordinaria",
-    "una sopravvenienza passiva straordinaria",
-    "una insussistenza passiva straordinaria"
-  ],
-  "answerIndex": 0
-},
-{
-  "id": "azi_q122",
-  "topic": "Economia Aziendale",
-  "question": "Rientra tra i ricavi non monetari:",
-  "choices": [
-    "l'incremento delle immobilizzazioni per lavori interni",
-    "i fitti attivi",
-    "la variazione delle rimanenze di prodotti",
-    "gli arrotondamenti attivi"
-  ],
-  "answerIndex": 0
-}
+    "id": "intermediari_q19",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nel canale di intermediazione finanziaria indiretto, gli intermediari finanziari offrono proprie \"attività\" gradite in termini di:",
+    "choices": [
+      "rischiosità",
+      "rendimento e liquidità",
+      "costo e durata",
+      "rischio, rendimento e liquidità"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q20",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nel canale di intermediazione finanziaria indiretto:",
+    "choices": [
+      "nessuna delle altre risposte è corretta",
+      "gli intermediari finanziari si interpongono con il proprio bilancio per conciliare le esigenze degli operatori finali",
+      "il trasferimento delle risorse finanziarie avviene direttamente",
+      "l'intermediario non assume una posizione di controparte nei confronti del datore o del prenditore"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q21",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti non rientra tra gli obiettivi finali della politica monetaria ed economica?",
+    "choices": [
+      "Stabilità dei prezzi",
+      "Crescita degli investimenti e del reddito",
+      "Piena occupazione",
+      "Tassi di interesse"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q22",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti prodotti non rientra tra quelli che offrono il servizio di impiego intermediato e fiduciario di risorse?",
+    "choices": [
+      "Fondi pensione",
+      "Sicav",
+      "Fondi Comuni di Investimento",
+      "Conto corrente bancario"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q23",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alla classificazione dei servizi finanziari, un esempio tipico dei pagamenti è rappresentato da:",
+    "choices": [
+      "la stanza di compensazione",
+      "il bonifico bancario",
+      "il conto corrente bancario",
+      "la moneta legale"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q24",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alla classificazione dei servizi finanziari, i servizi di finanziamento da intermediari:",
+    "choices": [
+      "nessuna delle altre risposte è corretta",
+      "sono basati sull'emissione di titoli",
+      "rappresentano l'attività che permette di coprire il fabbisogno finanziario di una impresa, collegato all'attività corrente o all'attività d'investimento",
+      "comportano la sollecitazione al pubblico risparmio"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q25",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alla classificazione dei servizi finanziari, i servizi di finanziamento diretto:",
+    "choices": [
+      "sono basati sull'emissione di titoli azionari e obbligazionari",
+      "comportano un'attività di screening e monitoring",
+      "nessuna delle altre risposte è corretta",
+      "rappresentano l'attività che permette di coprire il fabbisogno finanziario di una impresa, collegato all'attività corrente o all'attività d'investimento"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q26",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alla classificazione dei servizi finanziari, l'attività che consente l'incontro tra la domanda e l'offerta di strumenti finanziari nei mercati organizzati prende il nome di:",
+    "choices": [
+      "consulenza",
+      "assicurazione",
+      "negoziazione di titoli sui mercati finanziari",
+      "copertura e gestione del rischio"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q27",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alla classificazione dei servizi finanziari, i servizi che seguono la logica dell'hedging prendono il nome di:",
+    "choices": [
+      "custodia",
+      "copertura e gestione del rischio",
+      "negoziazione di titoli sui mercati finanziari",
+      "assicurazione"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q28",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alla classificazione dei servizi finanziari, i servizi che servizi che riguardano la copertura dei rischi specifici collegati alla vita umana e ai rischi di varia natura prendono il nome di:",
+    "choices": [
+      "negoziazione di titoli sui mercati finanziari",
+      "copertura e gestione dei rischi",
+      "assicurazione",
+      "custodia"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q29",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alla classificazione dei servizi finanziari, le cassette di sicurezza e il deposito rientrano nei servizi di:",
+    "choices": [
+      "negoziazione di titoli sui mercati finanziari",
+      "copertura e gestione dei rischi",
+      "assicurazione",
+      "custodia"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q30",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiamano i servizi che essendo stati autorizzati da un paese dell'Unione europea devono essere riconosciuti automaticamente dagli altri Stati?",
+    "choices": [
+      "Servizi di custodia",
+      "Servizi accessori",
+      "Servizi ammessi al mutuo riconoscimento",
+      "Servizi di negoziazione titoli"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q31",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti prodotti rientra tra quelli del risparmio gestito?",
+    "choices": [
+      "Leasing",
+      "Titoli di Stato",
+      "Depositi",
+      "Contratti di gestione patrimoniale"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q32",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti prodotti rientra tra quelli strettamente definiti finanziari?",
+    "choices": [
+      "Prestiti di firma",
+      "Contratti di gestione patrimoniale",
+      "Leasing",
+      "Strumenti del mercato monetario"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q33",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti prodotti rientra tra quelli bancari?",
+    "choices": [
+      "Strumenti derivati",
+      "Valori mobiliari",
+      "Prestiti per cassa",
+      "Fondi pensione"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q34",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti prodotti non rientra tra quelli del risparmio gestito?",
+    "choices": [
+      "Fondi pensione",
+      "Valori mobiliari",
+      "Contratti di gestione patrimoniale",
+      "Polizze vita"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q35",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti prodotti non rientra tra quelli strettamente definiti finanziari?",
+    "choices": [
+      "Quote di un organismo collettivo",
+      "Factoring",
+      "Strumenti derivati",
+      "Valori mobiliari"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q36",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti prodotti non rientra tra quelli bancari?",
+    "choices": [
+      "Carte di credito",
+      "Strumenti derivati",
+      "Depositi in conto corrente",
+      "Prestiti per cassa"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q37",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "In quante categorie possono essere distinti i prodotti del sistema finanziario?",
+    "choices": [
+      "In 2 categorie: prodotti bancari e prodotti finanziari",
+      "In 4 categorie: prodotti di raccolta, prodotti di impiego, strumenti di credito e strumenti di debito",
+      "In 3 categorie: prodotti bancari, prodotti del risparmio gestito e prodotti finanziari",
+      "In 2 categorie: prodotti di raccolta e prodotti di impiego"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q38",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "I rischi puri possono anche essere definiti:",
+    "choices": [
+      "rischi speculativi",
+      "nessuna delle altre risposte è corretta",
+      "rischi puri",
+      "rischi assicurativi"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q39",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "I rischi che si manifestano in caso di eventi che producono esclusivamente effetti negativi prendono il nome di:",
+    "choices": [
+      "rischi core",
+      "rischi non core",
+      "rischi puri",
+      "rischi speculativi"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q40",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "I rischi \"core\" sono:",
+    "choices": [
+      "rischi cui l'impresa è esposta come conseguenza dell'attività che svolge",
+      "rischi radicati nel tipo di attività svolta e non possono essere trasferiti",
+      "nessuna delle altre risposte è corretta",
+      "ad esempio, il rischio climatico per un'impresa agricola"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q41",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "I rischi finanziari possono anche essere definiti:",
+    "choices": [
+      "rischi assicurativi",
+      "rischi speculativi",
+      "nessuna delle altre risposte è corretta",
+      "rischi puri"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q42",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il rischio è definito come:",
+    "choices": [
+      "la variabilità dei risultati di un investimento",
+      "nessuna delle altre risposte è corretta",
+      "la certezza con la quale spesso vengono prese delle decisioni finanziarie",
+      "la variabilità attesa dei risultati ottenibili da un'attività finanziaria"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q43",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "I rischi che si manifestano in caso di eventi che producono effetti positivi o negativi di diversa intensità prendono il nome di:",
+    "choices": [
+      "rischi puri",
+      "rischi finanziari",
+      "rischi assicurativi",
+      "nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q44",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "I rischi \"non core\" sono:",
+    "choices": [
+      "rischi radicati nel tipo di attività svolta e non possono essere trasferiti",
+      "nessuna delle altre risposte è corretta",
+      "ad esempio, il rischio di credito per le banche",
+      "rischi cui l'impresa è esposta come conseguenza dell'attività che svolge"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q45",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa significa che un soggetto è avverso al rischio?",
+    "choices": [
+      "Se il soggetto è indifferente fra due probabilità uguali di subire una perdita o un guadagno",
+      "Se il soggetto richiederà che la perdita possibile sia inferiore al guadagno possibile",
+      "Nessuna delle altre risposte è corretta",
+      "Se il soggetto accetterà di investire anche nel caso in cui la perdita possibile sia superiore al guadagno possibile"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q46",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa significa che un soggetto è propenso al rischio?",
+    "choices": [
+      "Nessuna delle altre risposte è corretta",
+      "Se il soggetto è indifferente fra due probabilità uguali di subire una perdita o un guadagno",
+      "Se il soggetto richiederà che la perdita possibile sia inferiore al guadagno possibile",
+      "Se il soggetto accetterà di investire anche nel caso in cui la perdita possibile sia superiore al guadagno possibile"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q47",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama la tipologia di rischio connessa al danneggiamento dell'immagine della banca?",
+    "choices": [
+      "Rischio di credito",
+      "Rischio operativo",
+      "Rischio di reputazione",
+      "Rischio di mercato"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q48",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti rischi rientra nella tipologia dei rischi puri?",
+    "choices": [
+      "Rischio di mercato",
+      "Rischio di credito",
+      "Rischio di interesse",
+      "Rischio operativo"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q49",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il modello in grado di stimare la perdita massima che, con un certo grado di confidenza, potrebbe essere subita da parte di un investimento finanziario nel corso di un determinato orizzonte temporale si chiama:",
+    "choices": [
+      "Nessuna delle altre risposte è corretta",
+      "Duration",
+      "Value at Risk",
+      "Varianza"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q50",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa significa che un soggetto è neutrale al rischio?",
+    "choices": [
+      "Se il soggetto richiederà che la perdita possibile sia inferiore al guadagno possibile",
+      "Nessuna delle altre risposte è corretta",
+      "Se il soggetto è indifferente fra due probabilità uguali di subire una perdita o un guadagno",
+      "Se il soggetto accetterà di investire anche nel caso in cui la perdita possibile sia superiore al guadagno possibile"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q51",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama la tipologia di rischio connesso alla probabilità che un debitore non rispetti puntualmente i propri impegni di pagamento degli interessi e rimborso del capitale?",
+    "choices": [
+      "Rischio di credito",
+      "nessuna delle altre risposte è corretta",
+      "Rischio di insolvenza",
+      "Rischio operativo"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q52",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alle componenti del rischio di credito, la perdita prevedibile e misurabile in base alla probabilità media di insolvenza di ciascun debitore prende il nome di:",
+    "choices": [
+      "perdita attesa, perdita inattesa, effetto diversificazione",
+      "effetto diversificazione",
+      "perdita inattesa",
+      "premio al rischio"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q53",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "La valutazione del merito di credito che si basa sulla valutazione delle condizioni dell'affidato durante la vita economica del prestito prende il nome di:",
+    "choices": [
+      "diversificazione",
+      "fase di screening",
+      "selezione avversa",
+      "fase di monitoring"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q54",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il rischio connesso alla perdita del potere d'acquisto nel corso della vita economica dell'attività finanziaria prende il nome di:",
+    "choices": [
+      "rischio di credito",
+      "rischio di interesse",
+      "rischio monetario",
+      "rischio di controparte"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q55",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il rischio che sorge quando un operatore adempie la sua prestazione prima di essere sicuro di ricevere la controprestazione prende il nome di:",
+    "choices": [
+      "rischio operativo",
+      "rischio di credito",
+      "rischio sovrano",
+      "rischio di controparte"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q56",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa identifica il rischio sovrano?",
+    "choices": [
+      "è una tipologia di rischio di controparte",
+      "è riferito ai debiti di uno Stato, quando questo contrae debiti in valuta diversa da quella di propria emissione",
+      "è riferito a tutti i debitori di uno stesso paese, quando questi possono risultare inadempienti per cause specifiche del debitore o per questioni legate alla situazione economica generale del paese",
+      "Nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q57",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa identifica il rischio paese?",
+    "choices": [
+      "è una tipologia di rischio di controparte",
+      "Nessuna delle altre risposte è corretta",
+      "è riferito ai debiti di uno Stato, quando questo contrae debiti in valuta diversa da quella di propria emissione",
+      "è riferito a tutti i debitori di uno stesso paese, quando questi possono risultare inadempienti per cause specifiche del debitore o per questioni legate alla situazione economica generale del Paese"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q58",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama il compenso per il rischio mediamente sopportato dalla banca, da incorporare nel tasso d'interesse richiesto?",
+    "choices": [
+      "Tasso di inflazione",
+      "Perdita attesa",
+      "Premio al rischio",
+      "Var"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q59",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quali sono le principali componenti del rischio di credito?",
+    "choices": [
+      "Screening e monitoring",
+      "Perdita attesa, perdita inattesa, effetto diversificazione",
+      "Adverse selection e moral hazard",
+      "Nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q60",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "In quali fasi può articolarsi la valutazione del merito di credito?",
+    "choices": [
+      "Fase di monitoring (selezione iniziale) e fase di screening (valutazione delle condizioni dell'affidato durante la vita economica del prestito)",
+      "Nessuna delle altre risposte è corretta",
+      "Fase di diversificazione (selezione iniziale) e fase di stock picking (selezione finale)",
+      "Fase di screening (selezione iniziale) e fase di monitoring (valutazione delle condizioni dell'affidato durante la vita economica del prestito)"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q61",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Qual è il modello di vigilanza che prevede un'autorità unica per la stabilità, la trasparenza e la concorrenza?",
+    "choices": [
+      "Vigilanza per soggetti",
+      "Vigilanza per finalità",
+      "Vigilanza del regolatore unico",
+      "Vigilanza per attività"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q62",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Qual è il modello di vigilanza che prevede tre autorità rispettivamente per la stabilità del mercato e di ciascun intermediario, la trasparenza del mercato finanziario e a garanzia della concorrenza secondo un'impostazione di tipo orizzontale?",
+    "choices": [
+      "Vigilanza per soggetti",
+      "Vigilanza per finalità",
+      "Vigilanza del regolatore unico",
+      "Vigilanza per attività"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q63",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Qual è il modello di vigilanza che prevede autorità che si occupano di singole attività secondo un'impostazione di tipo orizzontale?",
+    "choices": [
+      "Vigilanza del regolatore unico",
+      "Vigilanza per finalità",
+      "Vigilanza per soggetti",
+      "Vigilanza per attività"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q64",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Qual è il modello di vigilanza che prevede tre autorità di supervisione rispettivamente per banche, mercati finanziari e assicurazioni secondo principio della riserva di attività all'interno di ciascun settore?",
+    "choices": [
+      "Vigilanza per attività",
+      "Vigilanza per finalità",
+      "Vigilanza del regolatore unico",
+      "Vigilanza per soggetti"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q65",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama quell'istituto che ha la funzione di garantire ed assicurare la trasparenza e la correttezza nella gestione e nell'amministrazione dei fondi pensione e in genere delle forme previdenziali?",
+    "choices": [
+      "Antitrust",
+      "Consob",
+      "Ivass",
+      "Covip"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q66",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "L'istituto che vigila sul comparto assicurativo si chiama:",
+    "choices": [
+      "Covip",
+      "Consob",
+      "Ivass",
+      "Antitrust"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q67",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale dei seguenti organi di vigilanza ha il compito in Italia di assicurare la stabilità e il buon funzionamento del sistema finanziario?",
+    "choices": [
+      "L'Istituto per la Vigilanza sulle Assicurazioni",
+      "Il Sistema Europeo delle Banche Centrali",
+      "La Commissione Nazionale per le Società e la Borsa",
+      "La Banca d'Italia"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q68",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale dei seguenti organi di vigilanza ha il compito in Italia di assicurare la trasparenza e la completezza delle informazioni, la correttezza dei comportamenti degli operatori nella prestazione dei servizi di investimento e il corretto ed efficiente funzionamento del mercato mobiliari?",
+    "choices": [
+      "L'Istituto per la Vigilanza sulle Assicurazioni",
+      "La Banca d'Italia",
+      "La Commissione Nazionale per le Società e la Borsa",
+      "L'Autorità Garante della Concorrenza e del Mercato"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q69",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Qual è quell'autorità amministrativa indipendente, dotata di personalità giuridica e piena autonomia la cui attività è rivolta alla tutela degli investitori, all'efficienza, alla trasparenza e allo sviluppo del mercato mobiliare italiano?",
+    "choices": [
+      "Ministero dell'Economia e delle Finanze",
+      "Comitato interministeriale per il credito e il risparmio",
+      "Commissione nazionale per le società e la borsa",
+      "Banca d'Italia"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q70",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Qual è l'organismo presieduto dal Ministero dell'Economia e delle Finanze al quale il TUB attribuisce compiti di alta vigilanza in materia di credito e di tutela del risparmio?",
+    "choices": [
+      "Comitato interministeriale per il credito e il risparmio",
+      "Commissione nazionale per le società e la borsa",
+      "Banca d'Italia",
+      "Ministero dell'Economia e delle Finanze"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q71",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quanti e quali sono i principali pilastri dell'Unione Bancaria Europea?",
+    "choices": [
+      "Sono tre: I requisiti patrimoniali minimi, Il processo di controllo prudenziale, La disciplina di mercato",
+      "Sono due: il Meccanismo unico di supervisione e il Meccanismo unico di risoluzione delle crisi",
+      "Sono due: il Meccanismo unico di supervisione e Requisiti finanziari minimi a copertura dei rischi",
+      "Nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q72",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti non rappresenta un organo di vigilanza europeo?",
+    "choices": [
+      "Consiglio europeo per il rischio sistemico",
+      "Sistema europeo delle autorità di vigilanza finanziaria",
+      "Sistema europeo delle banche centrali",
+      "Consiglio europeo sulla borsa e i mercati"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q73",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Indicare quale tra questi soggetti non rientra nella categoria degli \"altri intermediari creditizi\".",
+    "choices": [
+      "Società di leasing",
+      "Società di factoring",
+      "Società di intermediazione mobiliare",
+      "Società di credito al consumo"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q74",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Gli intermediari specializzati nella concessione di prestiti a privati per l'acquisto di beni prendono il nome di:",
+    "choices": [
+      "Società di credito al consumo",
+      "società di intermediazione mobiliare",
+      "società di leasing",
+      "società di factoring"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q75",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il contratto con cui un soggetto ottiene in locazione da un altro soggetto un bene, per un determinato periodo e dietro pagamento di canoni periodici riservandosi di restituirlo alla scadenza, oppure acquistarlo pagando un ulteriore canone previsto dal contratto si chiama:",
+    "choices": [
+      "contratto forward",
+      "leasing",
+      "factoring",
+      "fideiussione bancaria"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q76",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra le seguenti categorie non rientra tra gli intermediari finanziari in senso stretto?",
+    "choices": [
+      "Posta",
+      "Merchant bank",
+      "Società di leasing",
+      "Broker"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q77",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra le seguenti categorie rientra tra gli intermediari mobiliari?",
+    "choices": [
+      "Società finanziarie",
+      "Negoziatori",
+      "Cassa depositi e prestiti",
+      "Banca Centrale"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q78",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra le seguenti categorie non rientra tra gli intermediari mobiliari?",
+    "choices": [
+      "Cassa depositi e prestiti",
+      "Sim",
+      "Dealer",
+      "Broker"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q79",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra le seguenti categorie rientra tra gli intermediari finanziari in senso stretto?",
+    "choices": [
+      "Broker",
+      "Dealer",
+      "Società finanziarie",
+      "Sim"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "intermediari_q80",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa sono le SIM?",
+    "choices": [
+      "Una particolare tipologia di investitori istituzionali",
+      "Intermediari che rientrano tra gli altri intermediari creditizi",
+      "Società di investimento a capitale variabile",
+      "Intermediari autorizzati a offrire servizi di investimento"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q81",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quando i dealer agiscono come \"market maker\" significa che:",
+    "choices": [
+      "si impegnano ad acquistare e vendere titoli nel mercato al miglior prezzo",
+      "si impegnano ad acquistare e vendere titoli all'interno di un intervallo di prezzi prefissati",
+      "nessuna delle altre risposte è corretta",
+      "si impegnano ad acquistare e vendere titoli per conto terzi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q82",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama quella particolare categoria di intermediari che offrono un servizio di ricerca della contropartita per conto della clientela senza divenire essi stessi contropartita diretta?",
+    "choices": [
+      "Broker",
+      "Sicav",
+      "Sim",
+      "Dealer"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q83",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Come si chiama quella particolare categoria di soggetti che acquista titoli in nome proprio per collocarli presso la clientela, assumendone la posizione e il relativo rischio in titoli?",
+    "choices": [
+      "Sicav",
+      "Broker",
+      "Sim",
+      "Dealer"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q84",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Qual'è la tipologia di asta dei BOT?",
+    "choices": [
+      "Nessuna delle altre risposte è corretta",
+      "Asta competitiva",
+      "Sia l'asta marginale che l'asta competitiva",
+      "Asta marginale"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q85",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "I titoli di Stato in cui il livello delle cedole e il prezzo di rimborso sono predeterminati si chiamano:",
+    "choices": [
+      "titoli indicizzati",
+      "titoli a rendimento prefissato",
+      "titoli zero coupon",
+      "nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q86",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il meccanismo d'asta marginale è una tipologia d'asta in cui:",
+    "choices": [
+      "tutti i soggetti che risultano aggiudicatari di un quantitativo di strumenti finanziari offerti in asta pagano il medesimo prezzo",
+      "le offerte vengono ordinate in modo decrescente rispetto al tasso",
+      "gli strumenti finanziari sono emessi nell'arco di 90 minuti tra il momento dell'annuncio e la comunicazione dei risultati",
+      "ogni soggetto risultato aggiudicatario di un quantitativo di strumenti finanziari paga il prezzo che ha offerto"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q87",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti titoli di Stato si colloca tra quelli con durata di breve termine?",
+    "choices": [
+      "CCT",
+      "CTZ",
+      "BTP",
+      "BOT"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q88",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti titoli di Stato rappresenta un titolo indicizzato?",
+    "choices": [
+      "CCT",
+      "BOT",
+      "CTZ",
+      "BTP"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q89",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Quale tra i seguenti titoli di Stato è indicizzato?",
+    "choices": [
+      "Buoni del Tesoro Poliennali",
+      "Certificati di credito del Tesoro",
+      "Certificati del Tesoro zero coupon",
+      "Buoni Ordinari del Tesoro"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q90",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alle modalità di estinzione di un prestito obbligazionario, in quale tipologia di rimborso l'emittente pubblicizza ai portatori dei titoli il termine a partire dal quale l'intero prestito diventa rimborsabile?",
+    "choices": [
+      "Rimborso posticipato",
+      "Rimborso progressivo",
+      "Rimborso mediante acquisto sul mercato",
+      "Rimborso anticipato"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q91",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Con riferimento alle modalità di estinzione di un prestito obbligazionario, in quale tipologia di rimborso l'emittente può acquistare sul mercato e destinare all'annullamento una quota di titoli al massimo pari alla quota che il regolamento del prestito prevede debba essere rimborsata?",
+    "choices": [
+      "Rimborso anticipato",
+      "Rimborso diretto",
+      "Rimborso progressivo",
+      "Rimborso mediante acquisto sul mercato"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q92",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa sono le azioni privilegiate?",
+    "choices": [
+      "Azioni emesse da società le cui azioni sono quotate in mercati regolamentati italiani o di altri Paesi dell'UE",
+      "Titoli nominativi che, a fronte di priorità nella distribuzione degli utili e nella liquidazione del capitale, consentono il diritto di voto nell'assemblea straordinaria ma non in quella ordinaria",
+      "Azioni obbligatoriamente nominative che attribuiscono ai loro possessori una serie di diritti",
+      "Titoli che conferiscono al titolare la facoltà di scegliere a una data scadenza se acquistare lo status di azionista"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q93",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa sono le azioni di risparmio?",
+    "choices": [
+      "Azioni privilegiate emesse da società le cui azioni sono quotate in mercati regolamentati italiani o di altri Paesi dell'UE",
+      "Azioni obbligatoriamente nominative che attribuiscono ai loro possessori una serie di diritti",
+      "Titoli che conferiscono al titolare la facoltà di scegliere a una data scadenza se acquistare lo status di azionista",
+      "Titoli speciali privilegiati nella ripartizione degli utili e nel rimborso del capitale all'atto dello scioglimento della società"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q94",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Gli strumenti derivati sono:",
+    "choices": [
+      "strumenti di tipo partecipativo",
+      "strumenti finanziari il cui valore dipende dall'andamento del prezzo di un altro strumento finanziario o di una attività reale sottostante",
+      "titoli che vengono emessi da soggetti che hanno bisogno di finanziamenti",
+      "titoli obbligazionari il cui valore dipende dall'andamento dell'euribor"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q95",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Gli strumenti finanziari il cui valore dipende dal prezzo di un'attività sottostante che può essere costituita da un'attività reale, da un'attività finanziaria o da un indice dei prezzi prendono il nome di:",
+    "choices": [
+      "Strumenti convertibili",
+      "Contratti indicizzati",
+      "Titoli obbligazionari cum warrant",
+      "Strumenti derivati"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q96",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Che cosa sono i contratti a termine?",
+    "choices": [
+      "Titoli di debito che nascono con un rendimento variabile il cui valore dipende dall'andamento di un parametro",
+      "Contratti che conferiscono il diritto di acquistare o di vendere una specifica attività a una data prestabilita a un prezzo prefissato",
+      "Titoli il cui rendimento è connesso a uno strumento derivato",
+      "Contratti che sono negoziati in un mercato di borsa regolamentato"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "intermediari_q97",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nei contratti a termine colui che compra si aspetta che il prezzo:",
+    "choices": [
+      "cresca",
+      "diminuisca",
+      "nessuna delle altre risposte è corretta",
+      "rimanga lo stesso"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q98",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Il contratto mediante il quale una parte acquista il diritto, ma non l'obbligo, di concludere un successivo acquisto per una quantità determinata di una data attività a un prezzo prefissato prende il nome di:",
+    "choices": [
+      "opzione di tipo put",
+      "forward",
+      "swap",
+      "opzione di tipo call"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "intermediari_q99",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Le opzioni che danno al compratore il diritto ma non il dovere di vendere una quantità determinata di un'attività finanziaria o reale sottostante a un prezzo predeterminato a una certa data si chiamano:",
+    "choices": [
+      "opzioni put",
+      "opzioni call",
+      "forward",
+      "future"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "intermediari_q100",
+    "topic": "Economia degli Intermediari Finanziari",
+    "question": "Nel caso di un'opzione call, se il prezzo di mercato è maggiore dello strike price:",
+    "choices": [
+      "è indifferente",
+      "non c'è convenienza a esercitare l'opzione",
+      "c'è convenienza a esercitare l'opzione",
+      "nessuna delle altre risposte è corretta"
+    ],
+    "answerIndex": 2
+  }
 ]
